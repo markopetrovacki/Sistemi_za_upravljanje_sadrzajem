@@ -1,0 +1,239 @@
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* GLAVNI KONTEJNER */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* SEKCIJE */
+section {
+    margin-bottom: 50px;
+}
+
+/* NASLOVI */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* TABELE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #fbc898;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    background-color: #f6851b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e27613;
+}
+
+/* INPUT / SELECT */
+input, select {
+    padding: 10px;
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* KARTICE (ADMIN, SHOWS) */
+.card {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fafafa;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* SHOW KARTICE */
+/*.show-card {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.show-card + .show-card {
+    margin-top: 20px;
+}*/
+
+/* SHOW KARTICE – GRID LAYOUT */
+.show-card {
+    display: grid;
+    grid-template-columns:
+        140px   /* naziv */
+        90px    /* slika */
+        1.5fr   /* opis */
+        90px   /* zanr */
+        140px   /* status */
+        120px   /* slobodne */
+        120px   /* prodate */
+        160px;  /* dugme */
+
+    align-items: center;
+    gap: 20px;
+
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.show-card + .show-card {
+    margin-top: 20px;
+}
+
+
+.show-card img {
+    width: 80px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.show-card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.show-card strong {
+    display: block;
+ 
+}
+
+.access-yes {
+    color: green;
+    font-weight: bold;
+}
+
+.access-no {
+    color: red;
+    font-weight: bold;
+}
+.show-card button {
+   /* justify-self: center;*/
+    width: 100px;
+}
+
+@media (max-width: 1000px) {
+    .show-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .show-card button {
+        width: 100%;
+    }
+}
+
+
+
+
+/* STATUS */
+.access-yes {
+    color: green;
+    font-weight: bold;
+}
+
+.access-no {
+    color: red;
+    font-weight: bold;
+}
+
+
+#admin-section {
+    display: none;
+}
+
+.my-ticket-item{
+    padding-top: 10px;
+}
+
+
+
+
+.user-card {
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+}
+
+.user-card h3 {
+    margin-bottom: 16px;
+    font-size: 18px;
+    color: #333;
+}
+
+.user-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.user-row .label {
+    font-weight: 600;
+    color: #555;
+}
+
+.user-row .value {
+    color: #222;
+}
+
+.badge {
+    background: #eef2ff;
+    color: #3730a3;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.info-text {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #666;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}

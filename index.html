@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistem za Karte – dApp</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- GLAVNI KONTEJNER -->
+    <main class="container">
+
+        <!-- KORISNICI -->
+        <section id="users-section">
+            
+            <h2 id="adminHeader">Korisnici i uloge</h2>
+
+            <table id="usersTable">
+                <thead>
+                    <tr>
+                        <th>Adresa</th>
+                        <th>Ime</th>
+                        <th>Uloga</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- JS puni sadržaj -->
+                </tbody>
+            </table>
+            
+       <!--    <div id="userInfo" style="display: none;">
+                <p><strong>Ime:</strong><span id="userName"></span></p>
+                <p><strong>Uloga:</strong><span id="userRole"></span></p>
+            </div>  --> 
+            <div id="userInfo" class="user-card" style="display: none;">
+                <h3>👤 Vaš nalog</h3>
+
+                <div class="user-row">
+                    <span class="label">Ime:</span>
+                    <span id="userName" class="value"></span>
+                </div>
+
+                <div class="user-row">
+                    <span class="label">Uloga:</span>
+                    <span id="userRole" class="value badge"></span>
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <!-- PREDSTAVE / FILMOVI -->
+        <section id="shows-section">
+            <h2>Dostupne predstave / filmovi</h2>
+
+            <div id="showsContainer">
+                <!-- JS dinamički puni sadržaj -->
+            </div>
+        </section>
+
+        <section id="myTicketsSection">
+            <h2>🎟️ Moje karte</h2>
+            <div id="myTicketsContainer"></div>
+        </section>
+
+
+        <!-- ADMIN PANEL -->
+        <section id="admin-section">
+            <h2>Admin Panel (Access Control)</h2>
+
+            <div class="card">
+                <h3>Postavi limit karata</h3>
+
+                <input
+                    type="number"
+                    id="showIdLimit"
+                    placeholder="ID predstave"
+                >
+
+                <input
+                    type="number"
+                    id="ticketLimitInput"
+                    placeholder="Limit karata"
+                >
+
+                <br><br>
+
+                <button id="btnSetTicketLimit">
+                    Postavi limit
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Dozvola za kupovinu karata</h3>
+                <label>Predstava:</label>
+
+                <select id="accessShowId">
+                    <option value="1">Gospođa Ministarka</option>
+                    <option value="2">Labudovo Jezero</option>
+                    <option value="3">Hamlet</option>
+                </select>
+
+                <br><br>
+
+                <label>Uloga:</label>
+                
+                <select id="accessRole">
+                    <option value="0">Kupac</option>
+                    <option value="1">Student</option>
+                    <option value="2">Admin</option>
+                </select>
+
+                <br><br>
+
+                <button id="btnGrantAccess">➕ Dozvoli kupovinu</button>
+                <button id="btnRevokeAccess">➖ Zabrani kupovinu</button>
+            </div>
+
+            <div class="card">
+            <section id="specialAccessSection">
+                <h3>Specijalni pristup</h3>
+
+                <div class="special-access-box">
+                    <input type="text" id="specialUserAddress" placeholder="Adresa korisnika" />
+                    <input type="number" id="specialShowId" placeholder="ID predstave" />
+
+                    <br><br>
+                    
+                    <button id="btnApproveSpecial">Odobri specijalni pristup</button>
+                    <button id="btnCheckSpecial">Proveri specijalni pristup</button>
+
+                    <p id="specialAccessResult"></p>
+                </div>
+            </section>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
